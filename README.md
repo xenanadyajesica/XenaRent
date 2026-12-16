@@ -69,9 +69,9 @@ AJAX tidak berjalan jika `index.html` dibuka langsung dari folder (protokol `fil
 
 ## Tautan
 
-- Website: ISI_TAUTAN_GITHUB_PAGES
-- Video tutorial: ISI_TAUTAN_VIDEO
-- Repository: ISI_TAUTAN_REPOSITORY
+- Website: [ISI_TAUTAN_GITHUB_PAGES](https://xenanadyajesica.github.io/XenaRent/ )
+- Video tutorial: [ISI_TAUTAN_VIDEO](https://youtu.be/nJXRNszkkCs)
+- Repository: [ISI_TAUTAN_REPOSITORY](https://github.com/xenanadyajesica/XenaRent.git)
 
 ## Screenshot
 | Desktop | Smartphone |
