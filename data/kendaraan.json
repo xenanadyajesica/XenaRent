@@ -1,0 +1,44 @@
+{
+  "kendaraan": [
+    {
+      "id": 1,
+      "nama": "Toyota Avanza",
+      "jenis": "mobil",
+      "kapasitas": 7,
+      "transmisi": "Manual",
+      "tarif": 350000,
+      "tersedia": true,
+      "gambar": "assets/img/avanza.png"
+    },
+    {
+      "id": 2,
+      "nama": "Honda Brio",
+      "jenis": "mobil",
+      "kapasitas": 5,
+      "transmisi": "Otomatis",
+      "tarif": 300000,
+      "tersedia": false,
+      "gambar": "assets/img/brio.png"
+    },
+    {
+      "id": 3,
+      "nama": "Honda Vario 160",
+      "jenis": "motor",
+      "kapasitas": 2,
+      "transmisi": "Otomatis",
+      "tarif": 100000,
+      "tersedia": true,
+      "gambar": "assets/img/vario.png"
+    },
+    {
+      "id": 4,
+      "nama": "Toyota Hiace",
+      "jenis": "minibus",
+      "kapasitas": 14,
+      "transmisi": "Manual",
+      "tarif": 900000,
+      "tersedia": true,
+      "gambar": "assets/img/hiace.png"
+    }
+  ]
+}
