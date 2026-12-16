@@ -76,7 +76,7 @@ AJAX tidak berjalan jika `index.html` dibuka langsung dari folder (protokol `fil
 ## Screenshot
 | Desktop | Smartphone |
 |---|---|
-| ![Desktop](assets/docs/screenshots/desktop.png) | ![Smartphone](assets/docs/screenshots/mobile.png) |
+| ![Desktop](assets/screenshots/desktop.png) | ![Smartphone](assets/screenshots/mobile.png) |
 
 ## Penerapan Materi
 
